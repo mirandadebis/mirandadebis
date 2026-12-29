@@ -1,4 +1,4 @@
-## Olá, eu sou a Debora Miranda, mas pode me chamar de Debis! :woman_beard:
+## Olá, eu sou a Debora Miranda, mas pode me chamar de Debis! 👩🏾‍🦱
 
 <p>
   <a href="https://github-stats-extended.vercel.app/api?username=mirandadebis&rank_icon=github&custom_title=My%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=moltack">
